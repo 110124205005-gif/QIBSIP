@@ -115,9 +115,8 @@ java -cp "out;lib/*" main.Main
 
 ## Screenshots
 
-> Add your application screenshots in this section after running RailEase:
-> - **Login Screen:** `screenshots/login.png`
-> - **Dashboard:** `screenshots/dashboard.png`
-> - **Book Ticket:** `screenshots/book-ticket.png`
-> - **View Reservation:** `screenshots/view-reservation.png`
-> - **Cancel Reservation:** `screenshots/cancel-reservation.png`
+### Login Screen
+![RailEase Login Screen](screenshots/login.png)
+
+### Dashboard
+![RailEase Dashboard](screenshots/dashboard.png)
