@@ -1,0 +1,29 @@
+# Compiled Java & Maven output
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# VS Code temporary files
+.vscode/
+*.code-workspace
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Credentials & local env
+.env
+*.pem
+*.key
+credentials.json
