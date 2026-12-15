@@ -1,0 +1,46 @@
+# Compiled Java class files
+*.class
+
+# Log files
+*.log
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# Build output directories
+bin/
+build/
+out/
+target/
+dist/
+
+# IDE temporary files
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+.metadata/
+.vscode/
+nbproject/
+private/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+*.swo
+*.code-workspace
+
+# Credentials & local env
+.env
+*.pem
+*.key
+credentials.json
